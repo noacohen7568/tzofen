@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<title>הכספת הישנה</title><defs>
+<radialGradient id="light"><stop stop-color="#637a6d" stop-opacity=".6"/><stop offset="1" stop-color="#111e25"/></radialGradient>
+<linearGradient id="wood" x2="1" y2="1"><stop stop-color="#6e4931"/><stop offset="1" stop-color="#241d19"/></linearGradient>
+<pattern id="wall" width="80" height="70" patternUnits="userSpaceOnUse"><path d="M0 0H80V70H0Z M40 0V35M0 35H80M20 35V70" fill="none" stroke="#cbb689" stroke-opacity=".09"/></pattern>
+</defs><rect width="1000" height="760" fill="#14232b"/>
+<rect width="1000" height="760" fill="url(#light)"/><rect width="1000" height="760" fill="url(#wall)"/>
+<path d="M0 610H1000L1000 760H0Z" fill="#172329"/>
+<path d="M500 610L0 760M500 610L200 760M500 610L800 760M500 610L1000 760M0 675H1000M0 725H1000" stroke="#a38d65" stroke-opacity=".18"/>
+<path d="M80 610V125Q80 70 135 70H865Q920 70 920 125V610" fill="none" stroke="#b59c70" stroke-width="3" opacity=".3"/>
+<rect x="250" y="140" width="500" height="470" rx="15" fill="#303e41" stroke="#9c9a80" stroke-width="12"/><rect x="280" y="172" width="440" height="410" rx="8" fill="#243137" stroke="#647273" stroke-width="4"/><circle cx="500" cy="375" r="108" fill="#19282d" stroke="#b09b69" stroke-width="14"/><circle cx="500" cy="375" r="74" fill="none" stroke="#607271" stroke-width="3"/><path d="M500 375L586.0 375.0" stroke="#b7a173" stroke-width="12" stroke-linecap="round"/><path d="M500 375L543.0 449.5" stroke="#b7a173" stroke-width="12" stroke-linecap="round"/><path d="M500 375L457.0 449.5" stroke="#b7a173" stroke-width="12" stroke-linecap="round"/><path d="M500 375L414.0 375.0" stroke="#b7a173" stroke-width="12" stroke-linecap="round"/><path d="M500 375L457.0 300.5" stroke="#b7a173" stroke-width="12" stroke-linecap="round"/><path d="M500 375L543.0 300.5" stroke="#b7a173" stroke-width="12" stroke-linecap="round"/><circle cx="500" cy="375" r="23" fill="#b7a173"/><rect x="300" y="240" width="20" height="70" fill="#8b927f"/><rect x="300" y="460" width="20" height="70" fill="#8b927f"/><rect x="650" y="255" width="27" height="130" rx="5" fill="#a6a38a"/><ellipse cx="500" cy="700" rx="280" ry="22" fill="#000" opacity=".13"/><path d="M0 0H1000V760H0Z" fill="none" stroke="#07141a" stroke-width="40" opacity=".25"/></svg>

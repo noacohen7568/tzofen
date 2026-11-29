@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<title>השער הנסתר</title><defs>
+<radialGradient id="light"><stop stop-color="#627869" stop-opacity=".6"/><stop offset="1" stop-color="#111e25"/></radialGradient>
+<linearGradient id="wood" x2="1" y2="1"><stop stop-color="#6e4931"/><stop offset="1" stop-color="#241d19"/></linearGradient>
+<pattern id="wall" width="80" height="70" patternUnits="userSpaceOnUse"><path d="M0 0H80V70H0Z M40 0V35M0 35H80M20 35V70" fill="none" stroke="#cbb689" stroke-opacity=".09"/></pattern>
+</defs><rect width="1000" height="760" fill="#14232b"/>
+<rect width="1000" height="760" fill="url(#light)"/><rect width="1000" height="760" fill="url(#wall)"/>
+<path d="M0 610H1000L1000 760H0Z" fill="#172329"/>
+<path d="M500 610L0 760M500 610L200 760M500 610L800 760M500 610L1000 760M0 675H1000M0 725H1000" stroke="#a38d65" stroke-opacity=".18"/>
+<path d="M80 610V125Q80 70 135 70H865Q920 70 920 125V610" fill="none" stroke="#b59c70" stroke-width="3" opacity=".3"/>
+<path d="M325 610V270A175 175 0 0 1 675 270V610Z" fill="#0b171d" stroke="#9c8a65" stroke-width="16"/><path d="M352 605V280A148 148 0 0 1 648 280V605Z" fill="url(#wood)" stroke="#504331" stroke-width="5"/><path d="M375 230V600" stroke="#110f0d" stroke-opacity=".6" stroke-width="3"/><path d="M417 230V600" stroke="#110f0d" stroke-opacity=".6" stroke-width="3"/><path d="M459 230V600" stroke="#110f0d" stroke-opacity=".6" stroke-width="3"/><path d="M501 230V600" stroke="#110f0d" stroke-opacity=".6" stroke-width="3"/><path d="M543 230V600" stroke="#110f0d" stroke-opacity=".6" stroke-width="3"/><path d="M585 230V600" stroke="#110f0d" stroke-opacity=".6" stroke-width="3"/><path d="M627 230V600" stroke="#110f0d" stroke-opacity=".6" stroke-width="3"/><path d="M355 355H646M355 530H646" stroke="#252c2b" stroke-width="22"/><circle cx="590" cy="445" r="18" fill="none" stroke="#c9aa65" stroke-width="8"/><path d="M175 510L150 565H245L225 510Z" fill="#a98d51"/><rect x="172" y="405" width="55" height="104" rx="9" fill="#e1b96d" opacity=".8"/><path d="M163 405H237L219 375H181Z" fill="#292f2b"/><ellipse cx="500" cy="700" rx="280" ry="22" fill="#000" opacity=".13"/><path d="M0 0H1000V760H0Z" fill="none" stroke="#07141a" stroke-width="40" opacity=".25"/></svg>
