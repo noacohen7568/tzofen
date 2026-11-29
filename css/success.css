@@ -1,0 +1,48 @@
+.success-section    {
+    min-height: 65vh;
+    display: grid;
+    place-items: center;
+    padding-block: 70px;
+}
+
+.success-card    {
+    width: min(100%, 41rem);
+    text-align: center;
+    background: #fffcf6;
+    padding: 55px 42px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+.success-mark    {
+    display: grid;
+    place-items: center;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 26px;
+    border: 1px solid #b49a65;
+    border-radius: 50%;
+    color: #8b672e;
+    font-size: 2rem;
+}
+
+.success-card h1    {
+    font-size: 2.375rem;
+}
+
+.success-card p    {
+    color: #58696d;
+}
+
+.success-card .button    {
+    margin-top: 16px;
+}
+
+@media (max-width: 600px)    {
+    .success-card    {
+        padding: 32px 22px;
+    }
+    .success-card h1    {
+        font-size: 1.8125rem;
+    }
+}
